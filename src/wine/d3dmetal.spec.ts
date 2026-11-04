@@ -53,9 +53,9 @@ vi.mock("../clients", () => ({ DEFAULT_WINE_DISTRO_TAG: "9.9-dxmt" }));
 vi.mock("../clients/secret", () => ({ ENSURE_HOSTS: [] }));
 
 const release =
-  "https://github.com/dbc-hbin/wine-yaagl-d3dmetal/releases/download/wine-11.20-gptk4.0b3-2";
+  "https://github.com/dbc-hbin/wine-yaagl-d3dmetal/releases/download/wine-11.20-gptk4.0b3-3";
 const archiveHash =
-  "238994c8fdad7f5464f8c0d6451a680bb3dd0396c5b3e18f4fb4775b015a84d9";
+  "afbfe46abe2ebe58c5ce04f245669cada42cde99deab8f85663ccb67eb01b0db";
 const licenseHash =
   "5abb2d059be217663b00e8fd37e14411d374e11d17e3b744eebd49b8d17118c8";
 const archive = "/test/wine.d3dmetal.unique.tar.xz";
@@ -107,7 +107,7 @@ beforeEach(() => {
         files.add(args[2]);
         break;
       case "/usr/bin/stat":
-        stdOut = failure === "size" ? "1" : "307840868";
+        stdOut = failure === "size" ? "1" : "322652660";
         break;
       case "/usr/bin/shasum": {
         const path = args[3];

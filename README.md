@@ -75,7 +75,7 @@ node ./build-app.js
 
 The Wine menu entry **Wine 11.20 D3DMetal Async + Game Mode + Reflex**
 installs the complete macOS 26 runtime directly from the
-[pinned Wine release](https://github.com/dbc-hbin/wine-yaagl-d3dmetal/releases/tag/wine-11.20-gptk4.0b3-2).
+[pinned Wine release](https://github.com/dbc-hbin/wine-yaagl-d3dmetal/releases/tag/wine-11.20-gptk4.0b3-3).
 It includes the signed D3DMetal framework, stock graphics, native FSR and
 dependencies; no GPTK DMG selection, separate GPTK download or native preparation
 helper is required.
